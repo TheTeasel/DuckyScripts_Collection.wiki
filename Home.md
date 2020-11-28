@@ -1,1 +1,1 @@
-Welcome to the DuckyScripts_Collection wiki!
+[WIN10 - Disable Windows Defender](https://github.com/TheTeasel/DuckyScripts_Collection/wiki/WIN10---Disable-Windows-Defender)
