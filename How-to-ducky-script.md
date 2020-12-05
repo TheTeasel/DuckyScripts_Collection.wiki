@@ -1,5 +1,12 @@
 
 ## Getting started with ducky scripts
+### Syntax
+Ducky script is an easy language with very intuitive instructions that you can find below.
+
+Every instruction must be on a new line.
+
+Every command is written in ALL CAPS.
+
 ### Comments
 To comment your code you can use the REM instruction. If you're already familiar with programming languages, this is the equivalent to ```//```.
 | Commands      | Description              |
@@ -71,6 +78,14 @@ Ducky-encoder can take multiple keyboard layouts so be careful which one you cho
 | a-zA-Z        | All letters             |
 
 ### Write text
+You can easily emulate the input of a whole string with the ```STRING``` command.
 | Commands      | Description                             |
 | ------------- | --------------------------------------- |
-| STRING        | Everything after the REM will be ignored|
+| STRING        | The following text will be typed        |
+
+Example:
+```
+STRING I want that exact text to be written
+```
+
+You can find the official Hak5 documentation [here](https://docs.hak5.org/hc/en-us/articles/360010555153-Ducky-Script-the-USB-Rubber-Ducky-language).
