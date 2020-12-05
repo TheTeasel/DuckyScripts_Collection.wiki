@@ -1,3 +1,10 @@
+Due to the tamper protection on Windows, most scripts to disable Windows Defender through PS don't work anymore. That's why I decided to write this script. It's basically working as if the user was disabling it himself in the settings.
+
+This script does the following:
+1. Navigate to the Windows Defender settings
+2. Disable realtime protection
+3. Close the settings
+
 Please read the description in the script.
 
 ```
