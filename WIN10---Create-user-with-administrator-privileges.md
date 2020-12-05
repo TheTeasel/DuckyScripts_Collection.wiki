@@ -1,3 +1,16 @@
+This script does the following:
+1. Open a command prompt as administrator
+2. Create a user called with the following credentials:
+
+    **Username**: Coincoin 
+
+    **Password**: coincoin123
+
+3. Add the user to the administrators of the machine
+4. Close the command prompt
+
+Please read the description in the script.
+
 ```
 REM Author      : https://github.com/TheTeasel
 REM Description : Create user with administrator privileges
