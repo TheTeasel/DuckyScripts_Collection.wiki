@@ -1,14 +1,14 @@
 
 ## Getting started with ducky scripts
 ### Syntax
-Ducky script is an easy language with very intuitive instructions that you can find below.
+Ducky script is an easy language with very intuitive commands that you can find below.
 
-Every instruction must be on a new line.
+Every command must be on a new line.
 
 Every command is written in ALL CAPS.
 
 ### Comments
-To comment your code you can use the ```REM``` instruction. If you're already familiar with programming languages, this is the equivalent to ```//```.
+To comment your code you can use the ```REM``` command. If you're already familiar with programming languages, this is the equivalent to ```//```.
 
 | Commands      | Description              |
 | ------------- | -------------------------|
@@ -30,20 +30,20 @@ In most cases you will have to use delays in your script simply because your com
 
 ```DEFAULT_DELAY``` is an optional command to specify the delay between each command in the script. This is very useful for debugging. ```DEFAULT_DELAY``` **have to be placed at the beginning of the script**.
 
-Example 0 : Make the script wait 1,5 seconds after each instruction.
+Example 0 : Make the script wait 1,5 seconds after each command.
 ```
 DEFAULT_DELAY 1500
 ```
 
-Example 1 : Make the script wait for 1,5 seconds after INSTRUCTION1 and INSTRUCTION2.
+Example 1 : Make the script wait for 1,5 seconds after COMMAND_1 and COMMAND_2.
 ```
-INSTRUCTION1
+COMMAND_1
 DELAY 1500
-INSTRUCTION2
+COMMAND_2
 ```
 
 ### Keystroke
-Ducky-encoder can take multiple keyboard layouts so be careful when encoding your payloads. Both [Ducky Encoder](https://shop.hak5.org/pages/ducky-encoder) and [Ducktoolkit](https://ducktoolkit.com/) can be useful to help you.
+Ducky-encoder can take multiple keyboard layouts so be careful when encoding your payloads. [Ducky Encoder](https://shop.hak5.org/pages/ducky-encoder) and [Ducktoolkit](https://ducktoolkit.com/) are online encoders and can save you a lot of time.
 
 | Commands      | Comment                 |
 | ------------- | ----------------------- |
