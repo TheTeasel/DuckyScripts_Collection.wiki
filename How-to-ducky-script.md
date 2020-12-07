@@ -8,7 +8,8 @@ Every instruction must be on a new line.
 Every command is written in ALL CAPS.
 
 ### Comments
-To comment your code you can use the REM instruction. If you're already familiar with programming languages, this is the equivalent to ```//```.
+To comment your code you can use the ```REM``` instruction. If you're already familiar with programming languages, this is the equivalent to ```//```.
+
 | Commands      | Description              |
 | ------------- | -------------------------|
 | REM           | The line will be ignored |
@@ -19,7 +20,8 @@ REM This is a comment explaining what the following section is about and will no
 ```
 
 ### Delays
-In most cases will you have to use delays in your script simply because your computer cannot process everything instantly (some windows may take a few seconds to open, etc.)
+In most cases you will have to use delays in your script simply because your computer cannot process everything instantly (some windows may take a few seconds to open, etc.)
+
 | Commands      | Description                                      | Parameter                                                |
 | ------------- | ------------------------------------------------ | -------------------------------------------------------- |
 | DEFAULTDELAY  | Set the time to wait between each of the commands| A delay value (in milliseconds * 10) between 1 and 10000 |
@@ -41,7 +43,7 @@ INSTRUCTION2
 ```
 
 ### Keystroke
-Ducky-encoder can take multiple keyboard layouts so be careful which one you chose. Both [Ducky Encoder](https://shop.hak5.org/pages/ducky-encoder) and [Ducktoolkit](https://ducktoolkit.com/) can be useful to help you.
+Ducky-encoder can take multiple keyboard layouts so be careful when encoding your payloads. Both [Ducky Encoder](https://shop.hak5.org/pages/ducky-encoder) and [Ducktoolkit](https://ducktoolkit.com/) can be useful to help you.
 
 | Commands      | Comment                 |
 | ------------- | ----------------------- |
@@ -87,5 +89,20 @@ Example:
 ```
 STRING I want that exact text to be written
 ```
+
+### Examples
+```
+REM This is an example script for the rubber ducky
+DELAY 1000
+REM Open Windows cmd as administrator
+GUI r
+DELAY 500
+STRING powershell Start-Process cmd -Verb runAs
+ENTER
+DELAY 1500
+ALT o
+REM Now you can do whatever you want with the command prompt and admin rights
+```
+
 
 You can find the official Hak5 documentation [here](https://docs.hak5.org/hc/en-us/articles/360010555153-Ducky-Script-the-USB-Rubber-Ducky-language).
